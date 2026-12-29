@@ -1,0 +1,6 @@
+{
+  "name": "ILKORA",
+  "description": "ILKORA — Independent digital design and creative technology studio crafting thoughtful, functional digital identities in English and Persian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

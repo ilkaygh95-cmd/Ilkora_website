@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پروژه‌ها — استودیو ILKORA</title>
+  <meta name="description" content="مطالعات مفهومی استودیو ILKORA در زمینه تایپوگرافی، تعامل و معماری دیجیتال.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page-title-key="page_title_projects">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link" aria-label="ILKORA Home">
+        <img src="assets/images/ilkora-logo.svg" alt="ILKORA" class="ilkora-logo logo-header">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="index.html#home" data-i18n="nav_home" class="nav-link">خانه</a>
+        <a href="about.html" data-i18n="nav_about" class="nav-link">درباره ما</a>
+        <a href="services.html" data-i18n="nav_services" class="nav-link">خدمات</a>
+        <a href="projects.html" data-i18n="nav_projects" class="nav-link is-active">پروژه‌ها</a>
+        <a href="contact.html" data-i18n="nav_contact" class="nav-link">تماس</a>
+        <a href="welcome.html" data-i18n="nav_portal" class="nav-pill matte-burgundy-glass matte-burgundy-glass-hover">دعوت‌نامه</a>
+      </nav>
+
+      <div class="header-controls">
+        <button id="lang-toggle" type="button" class="lang-btn matte-burgundy-glass matte-burgundy-glass-hover" aria-label="Switch Language">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+          <span id="lang-label">EN</span>
+        </button>
+
+        <button id="theme-toggle" type="button" class="icon-btn matte-burgundy-glass matte-burgundy-glass-hover" aria-label="Toggle Light or Dark Mode">
+          <span id="theme-icon" aria-hidden="true"></span>
+        </button>
+
+        <button id="mobile-menu-btn" type="button" class="icon-btn menu-btn matte-burgundy-glass matte-burgundy-glass-hover" aria-label="Open Navigation Menu">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-menu" hidden class="mobile-menu">
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="index.html#home" data-i18n="nav_home">خانه</a>
+        <a href="about.html" data-i18n="nav_about">درباره ما</a>
+        <a href="services.html" data-i18n="nav_services">خدمات</a>
+        <a href="projects.html" data-i18n="nav_projects">پروژه‌ها</a>
+        <a href="contact.html" data-i18n="nav_contact">تماس</a>
+        <a href="welcome.html" data-i18n="nav_portal" class="is-accent">دعوت‌نامه</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section-no-border matte-burgundy-backdrop">
+      <div class="glow-plane glow-hero-primary" aria-hidden="true"></div>
+      <div class="container section-inner">
+        <div class="section-header section-header-split">
+          <div class="section-heading-group">
+            <span class="text-label-sm kicker">03 / <span data-i18n="work_kicker">آثار برگزیده</span></span>
+            <h1 data-i18n="work_title" class="text-headline-lg">مطالعات مفهومی استودیو</h1>
+          </div>
+          <p data-i18n="work_subtitle" class="text-body-md section-subtitle">
+            نمونه‌های مفهومی که رویکرد ILKORA به تایپوگرافی، تعامل و معماری دیجیتال را نمایش می‌دهند.
+          </p>
+        </div>
+
+        <div id="portfolio-grid" class="portfolio-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/images/ilkora-logo.svg" alt="ILKORA" class="ilkora-logo logo-footer">
+        <p data-i18n="footer_desc" class="text-body-md footer-desc">
+          یک استودیو مستقل طراحی دیجیتال و فناوری خلاق که هویت‌های دیجیتال کاربردی و معنادار می‌سازد.
+        </p>
+      </div>
+
+      <div class="footer-col footer-nav-col">
+        <span data-i18n="footer_nav_heading" class="text-label-sm kicker footer-col-heading">ناوبری</span>
+        <a href="index.html#home" data-i18n="nav_home" class="footer-link">خانه</a>
+        <a href="about.html" data-i18n="nav_about" class="footer-link">درباره ما</a>
+        <a href="services.html" data-i18n="nav_services" class="footer-link">خدمات</a>
+        <a href="projects.html" data-i18n="nav_projects" class="footer-link">پروژه‌ها</a>
+        <a href="contact.html" data-i18n="nav_contact" class="footer-link">تماس</a>
+      </div>
+
+      <div class="footer-col footer-srv-col">
+        <span data-i18n="footer_srv_heading" class="text-label-sm kicker footer-col-heading">خدمات</span>
+        <a href="services.html" data-i18n="srv_1_title" class="footer-link">طراحی و توسعه وب‌سایت</a>
+        <a href="services.html" data-i18n="srv_2_title" class="footer-link">راهکارهای دیجیتال کسب‌وکار</a>
+        <a href="services.html" data-i18n="srv_3_title" class="footer-link">حضور دیجیتال شخصی</a>
+        <a href="services.html" data-i18n="srv_4_title" class="footer-link">تجربه‌های خلاقانه دیجیتال</a>
+      </div>
+
+      <div class="footer-col footer-connect-col">
+        <span data-i18n="footer_connect_heading" class="text-label-sm kicker footer-col-heading">ارتباط</span>
+        <a href="mailto:ilkaygh95@gmail.com" class="footer-link">ilkaygh95@gmail.com</a>
+        <a href="https://www.linkedin.com/in/selma-ghoreishi-284273459/" target="_blank" rel="noopener noreferrer" data-i18n="contact_linkedin_label" class="footer-link">لینکدین</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span data-i18n="footer_copy" class="text-label-sm muted">© ۲۰۲۶ استودیو ILKORA. تمامی حقوق محفوظ است.</span>
+        <span data-i18n="footer_note" class="text-label-sm muted">استودیو مستقل طراحی دیجیتال و خلاقیت</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div id="project-modal" hidden class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div class="modal-title-group">
+          <span id="modal-category" class="text-label-sm kicker"></span>
+          <h3 id="modal-title" class="text-headline-md"></h3>
+        </div>
+        <button id="modal-close-btn" type="button" class="modal-close" aria-label="Close project details">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <img id="modal-image" src="" alt="" class="modal-image">
+      <p id="modal-details" class="text-body-lg muted"></p>
+      <div class="modal-footer">
+        <button id="modal-cta-btn" type="button" class="btn btn-primary">
+          <span data-i18n="modal_cta">گفتگو درباره مسیر مشابه</span>
+          <svg class="icon icon-directional" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,955 @@
+<!DOCTYPE html><html lang="en" dir="ltr" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ILKORA — Digital Design &amp; Creative Studio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="57edd86215338d1f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-burgundy': '#480B16',
+        'burgundy-elevated': '#510D1B',
+        'burgundy-dark': '#3B080E',
+        'burgundy-deepest': '#2D0710',
+        'warm-white': '#F5F0EB',
+        'cream': '#E8DED2',
+        'pure-white': '#FFFFFF',
+        'obsidian': '#0D0B0B',
+        'success': '#2E7D4F',
+        'warning': '#B45309',
+        'error': '#BA1A1A',
+        'light-surface': '#F5F0EB',
+        'light-surface-container-low': '#FAF7F3',
+        'light-surface-container': '#E8DED2',
+        'light-surface-container-high': '#CEC5BA',
+        'light-on-surface': '#0D0B0B',
+        'light-on-surface-variant': '#353028',
+        'light-primary': '#480B16',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#510D1B',
+        'light-on-primary-container': '#F5F0EB',
+        'light-secondary': '#3B080E',
+        'light-on-secondary': '#F5F0EB',
+        'light-outline': '#989085',
+        'light-outline-variant': '#CEC5BA',
+        'dark-surface': '#0D0B0B',
+        'dark-surface-container-low': '#161212',
+        'dark-surface-container': '#1D1B1B',
+        'dark-surface-container-high': '#262121',
+        'dark-on-surface': '#F5F0EB',
+        'dark-on-surface-variant': '#E8DED2',
+        'dark-primary': '#480B16',
+        'dark-on-primary': '#F5F0EB',
+        'dark-primary-container': '#510D1B',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#E8DED2',
+        'dark-on-secondary': '#0D0B0B',
+        'dark-outline': '#544343',
+        'dark-outline-variant': '#333030',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '600' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.75px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600&amp;family=Inter:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .ilkora-logo {
+      transition: filter 180ms ease-out;
+    }
+    html:not(.dark) .ilkora-logo {
+      filter: brightness(0.08);
+    }
+    .matte-burgundy-backdrop {
+      background:
+        radial-gradient(ellipse 75% 65% at 82% 18%, rgba(81, 13, 27, 0.62) 0%, rgba(45, 7, 16, 0.42) 45%, rgba(13, 11, 11, 0) 76%),
+        radial-gradient(circle at 15% 84%, rgba(72, 11, 22, 0.48) 0%, rgba(13, 11, 11, 0) 62%);
+    }
+    html:not(.dark) .matte-burgundy-backdrop {
+      background:
+        radial-gradient(ellipse 75% 65% at 82% 18%, rgba(72, 11, 22, 0.14) 0%, rgba(232, 222, 210, 0.45) 55%, rgba(245, 240, 235, 0) 80%);
+    }
+    .matte-burgundy-section-glow {
+      background:
+        radial-gradient(ellipse 55% 50% at 15% 25%, rgba(72, 11, 22, 0.32) 0%, rgba(13, 11, 11, 0) 70%),
+        radial-gradient(ellipse 50% 45% at 85% 75%, rgba(81, 13, 27, 0.28) 0%, rgba(13, 11, 11, 0) 72%);
+    }
+    html:not(.dark) .matte-burgundy-section-glow {
+      background:
+        radial-gradient(ellipse 55% 50% at 15% 25%, rgba(72, 11, 22, 0.08) 0%, rgba(245, 240, 235, 0) 70%),
+        radial-gradient(ellipse 50% 45% at 85% 75%, rgba(81, 13, 27, 0.07) 0%, rgba(245, 240, 235, 0) 72%);
+    }
+    .matte-burgundy-glass {
+      background: linear-gradient(145deg, rgba(81, 13, 27, 0.22) 0%, rgba(45, 7, 16, 0.28) 52%, rgba(13, 11, 11, 0.38) 100%);
+      backdrop-filter: blur(36px) saturate(145%);
+      -webkit-backdrop-filter: blur(36px) saturate(145%);
+      box-shadow: inset 0 1px 0 rgba(232, 222, 210, 0.22), inset 0 0 28px rgba(81, 13, 27, 0.16), 0 14px 36px rgba(0, 0, 0, 0.34);
+    }
+    .matte-burgundy-glass:hover {
+      background: linear-gradient(145deg, rgba(81, 13, 27, 0.30) 0%, rgba(45, 7, 16, 0.36) 52%, rgba(13, 11, 11, 0.44) 100%);
+      box-shadow: inset 0 1px 0 rgba(232, 222, 210, 0.28), inset 0 0 32px rgba(81, 13, 27, 0.22), 0 16px 40px rgba(0, 0, 0, 0.40);
+    }
+    html:not(.dark) .matte-burgundy-glass {
+      background: linear-gradient(145deg, rgba(250, 247, 243, 0.46) 0%, rgba(232, 222, 210, 0.36) 100%);
+      backdrop-filter: blur(36px) saturate(135%);
+      -webkit-backdrop-filter: blur(36px) saturate(135%);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.72), inset 0 0 24px rgba(72, 11, 22, 0.04), 0 10px 28px rgba(13, 11, 11, 0.06);
+    }
+    html:not(.dark) .matte-burgundy-glass:hover {
+      background: linear-gradient(145deg, rgba(250, 247, 243, 0.58) 0%, rgba(232, 222, 210, 0.48) 100%);
+    }
+    html[dir="rtl"] body,
+    html[dir="rtl"] .font-display,
+    html[dir="rtl"] .font-headline,
+    html[dir="rtl"] .font-title,
+    html[dir="rtl"] .font-body,
+    html[dir="rtl"] .font-label {
+      font-family: 'IBM Plex Sans Arabic', 'Inter', sans-serif !important;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body antialiased selection:bg-deep-burgundy selection:text-warm-white transition-colors duration-surface-enter">
+
+  <!-- Top Navigation -->
+  <header class="sticky top-0 z-40 w-full bg-light-surface/45 dark:bg-obsidian/40 backdrop-blur-2xl border-b border-light-outline-variant/60 dark:border-cream/15">
+    <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+      <a href="#home" class="flex items-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-deep-burgundy rounded-sm" aria-label="ILKORA Home">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrByRY75Q-TjZVYC-tcH8sEFyX8ZGDKwaU-4y70rGDCuqwL-jZyt_jG55oLJuKI6Z1Nb6c5CPq1UYn8639n3Dn4_zJ1KyPhm_0ZLxQKSVuNLur2HFtu8ccmx8Az1_OfTPb0o3bQOh4pFKwywZWU7ciOyqdgUY62qCvDArfOanFNw393LD22dj4ZFD9HSTkoYPO3BVVRuPO6Uwyy1kfhaGGjjh9xtnee_rH1PqWxEqLMuhiji2ik" alt="ILKORA" class="ilkora-logo h-7 w-auto object-contain" data-stitch-original-src="1f6b83cd210c37c6===../../images/ilkora_logo.png">
+      </a>
+
+      <nav class="hidden md:flex items-center gap-gutter-xl" aria-label="Primary Navigation">
+        <a href="#home" data-i18n="nav_home" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-deep-burgundy dark:hover:text-pure-white transition-colors duration-state-change">Home</a>
+        <a href="#about" data-i18n="nav_about" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-deep-burgundy dark:hover:text-pure-white transition-colors duration-state-change">About</a>
+        <a href="#services" data-i18n="nav_services" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-deep-burgundy dark:hover:text-pure-white transition-colors duration-state-change">Services</a>
+        <a href="#projects" data-i18n="nav_projects" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-deep-burgundy dark:hover:text-pure-white transition-colors duration-state-change">Projects</a>
+        <a href="#contact" data-i18n="nav_contact" class="font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-deep-burgundy dark:hover:text-pure-white transition-colors duration-state-change">Contact</a>
+        <a href="../ilkora-welcome-gate/ILKORAWelcomeGate.html" data-i18n="nav_portal" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full matte-burgundy-glass border border-light-outline-variant dark:border-burgundy-elevated/50 font-label text-label-sm text-deep-burgundy dark:text-cream hover:border-deep-burgundy dark:hover:border-cream/50 transition-colors duration-state-change">Invitation</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="lang-toggle" type="button" onclick="toggleLanguage()" class="inline-flex items-center gap-gutter-xs px-3 py-1.5 rounded-full matte-burgundy-glass border border-light-outline-variant dark:border-cream/20 hover:border-deep-burgundy dark:hover:border-cream/50 text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change" aria-label="Switch Language">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">translate</span>
+          <span id="lang-label" data-design-text-token="label-sm" class="font-label text-label-sm">FA</span>
+        </button>
+
+        <button id="theme-toggle" type="button" onclick="toggleTheme()" class="inline-flex items-center justify-center w-9 h-9 rounded-full matte-burgundy-glass border border-light-outline-variant dark:border-cream/20 hover:border-deep-burgundy dark:hover:border-cream/50 text-light-on-surface dark:text-dark-on-surface transition-colors duration-state-change" aria-label="Toggle Light or Dark Mode">
+          <span id="theme-icon" class="material-symbols-outlined text-[18px]" aria-hidden="true">light_mode</span>
+        </button>
+
+        <button id="mobile-menu-btn" type="button" onclick="toggleMobileMenu()" class="md:hidden inline-flex items-center justify-center w-9 h-9 rounded-full matte-burgundy-glass border border-light-outline-variant dark:border-cream/20 text-light-on-surface dark:text-dark-on-surface" aria-label="Open Navigation Menu">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" hidden class="md:hidden border-t border-light-outline-variant dark:border-cream/15 bg-light-surface/60 dark:bg-obsidian/55 backdrop-blur-2xl px-gutter-lg py-gutter-md">
+      <nav class="flex flex-col gap-gutter-md" aria-label="Mobile Navigation">
+        <a href="#home" onclick="closeMobileMenu()" data-i18n="nav_home" class="font-label text-label-lg py-1">Home</a>
+        <a href="#about" onclick="closeMobileMenu()" data-i18n="nav_about" class="font-label text-label-lg py-1">About</a>
+        <a href="#services" onclick="closeMobileMenu()" data-i18n="nav_services" class="font-label text-label-lg py-1">Services</a>
+        <a href="#projects" onclick="closeMobileMenu()" data-i18n="nav_projects" class="font-label text-label-lg py-1">Projects</a>
+        <a href="#contact" onclick="closeMobileMenu()" data-i18n="nav_contact" class="font-label text-label-lg py-1">Contact</a>
+        <a href="../ilkora-welcome-gate/ILKORAWelcomeGate.html" onclick="closeMobileMenu()" data-i18n="nav_portal" class="font-label text-label-lg py-1 text-deep-burgundy dark:text-cream">Invitation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="w-full">
+    <!-- A. HERO SECTION -->
+    <section id="home" class="relative overflow-hidden matte-burgundy-backdrop border-b border-light-outline-variant/60 dark:border-burgundy-elevated/40">
+      <!-- Subtle Architectural Matte Burgundy Frosted Glass Planes -->
+      <div aria-hidden="true" class="pointer-events-none absolute -top-24 end-0 w-[520px] h-[520px] rounded-full bg-deep-burgundy/35 dark:bg-burgundy-elevated/35 blur-3xl"></div>
+      <div aria-hidden="true" class="pointer-events-none absolute bottom-0 start-1/4 w-[380px] h-[260px] rounded-full bg-burgundy-dark/30 blur-3xl"></div>
+
+      <div class="relative max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-16 lg:py-24 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-8 flex flex-col items-start gap-gutter-lg">
+          <div class="py-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrByRY75Q-TjZVYC-tcH8sEFyX8ZGDKwaU-4y70rGDCuqwL-jZyt_jG55oLJuKI6Z1Nb6c5CPq1UYn8639n3Dn4_zJ1KyPhm_0ZLxQKSVuNLur2HFtu8ccmx8Az1_OfTPb0o3bQOh4pFKwywZWU7ciOyqdgUY62qCvDArfOanFNw393LD22dj4ZFD9HSTkoYPO3BVVRuPO6Uwyy1kfhaGGjjh9xtnee_rH1PqWxEqLMuhiji2ik" alt="ILKORA" class="ilkora-logo h-14 sm:h-16 w-auto object-contain" data-stitch-original-src="1f6b83cd210c37c6===../../images/ilkora_logo.png">
+          </div>
+
+          <h1 data-design-text-token="display-lg" data-i18n="hero_headline" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+            Designing Digital Experiences.<br>Building Meaningful Connections.
+          </h1>
+
+          <p data-design-text-token="body-lg" data-i18n="hero_subtext" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">
+            We bring ideas to life through thoughtful design, modern technology and digital solutions.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-2">
+            <!-- COMPONENT: button-primary -->
+            <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md bg-deep-burgundy/90 hover:bg-burgundy-elevated active:bg-burgundy-dark backdrop-blur-md text-warm-white border border-burgundy-elevated/60 transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cream">
+              <span data-design-text-token="label-lg" data-i18n="hero_cta_work" class="font-label text-label-lg">Explore Our Work</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_downward</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-md matte-burgundy-glass text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-burgundy-elevated/50 hover:border-deep-burgundy dark:hover:border-cream/50 transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-deep-burgundy">
+              <span data-design-text-token="label-lg" data-i18n="hero_cta_connect" class="font-label text-label-lg">Let&#39;s Connect</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Editorial Studio Card -->
+        <div class="lg:col-span-4">
+          <aside class="rounded-lg matte-burgundy-glass border border-light-outline-variant dark:border-burgundy-elevated/50 p-gutter-lg flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between border-b border-light-outline-variant/60 dark:border-burgundy-elevated/40 pb-gutter-md">
+              <span data-design-text-token="label-sm" data-i18n="hero_card_kicker" class="font-label text-label-sm text-deep-burgundy dark:text-cream uppercase tracking-wider">Independent Studio</span>
+              <span class="w-2.5 h-2.5 rounded-full bg-deep-burgundy dark:bg-burgundy-elevated border border-cream/30"></span>
+            </div>
+            <p data-design-text-token="body-md" data-i18n="hero_card_body" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+              Digital design, modern web architecture, and purposeful identity systems crafted for businesses, creators, and independent professionals.
+            </p>
+            <div class="grid grid-cols-2 gap-gutter-md pt-2 border-t border-light-outline-variant/60 dark:border-burgundy-elevated/40">
+              <div>
+                <span data-design-text-token="label-sm" data-i18n="hero_stat_1_label" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block">Focus</span>
+                <span data-design-text-token="title-md" data-i18n="hero_stat_1_val" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Design &amp; Tech</span>
+              </div>
+              <div>
+                <span data-design-text-token="label-sm" data-i18n="hero_stat_2_label" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block">Languages</span>
+                <span data-design-text-token="title-md" data-i18n="hero_stat_2_val" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">EN / فارسی</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. ABOUT ILKORA -->
+    <section id="about" class="py-16 lg:py-24 border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <div class="lg:col-span-4 flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream uppercase">01 / <span data-i18n="about_kicker">Philosophy</span></span>
+          <h2 data-design-text-token="headline-lg" data-i18n="about_title" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+            Thoughtful Ideas, Built to Endure
+          </h2>
+        </div>
+
+        <div class="lg:col-span-8 flex flex-col gap-gutter-lg">
+          <p data-design-text-token="headline-md" data-i18n="about_p1" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface text-pretty">
+            At ILKORA, we believe great digital experiences begin with thoughtful ideas.
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <p data-design-text-token="body-lg" data-i18n="about_p2" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+              We combine creative thinking, purposeful design and technology to create digital experiences that are both meaningful and functional.
+            </p>
+            <p data-design-text-token="body-lg" data-i18n="about_p3" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+              Our approach focuses on understanding people, solving problems and building digital identities that stand out.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. SERVICES -->
+    <section id="services" class="relative overflow-hidden matte-burgundy-section-glow py-16 lg:py-24 border-b border-light-outline-variant/60 dark:border-burgundy-elevated/30">
+      <div class="relative max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream uppercase">02 / <span data-i18n="services_kicker">Capabilities</span></span>
+            <h2 data-design-text-token="headline-lg" data-i18n="services_title" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+              Studio Services
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" data-i18n="services_subtitle" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-md text-pretty">
+            Focused digital craft tailored for businesses, creators, and independent professionals.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Service 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg matte-burgundy-glass border border-light-outline-variant dark:border-dark-outline-variant hover:border-deep-burgundy dark:hover:border-burgundy-elevated transition-colors duration-state-change p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream">01</span>
+                <div class="w-10 h-10 rounded-md bg-deep-burgundy/10 dark:bg-deep-burgundy/40 border border-deep-burgundy/30 flex items-center justify-center text-deep-burgundy dark:text-cream">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">web</span>
+                </div>
+              </div>
+              <h3 data-design-text-token="title-lg" data-i18n="srv_1_title" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Website Design &amp; Development</h3>
+              <p data-design-text-token="body-md" data-i18n="srv_1_desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                Design and develop modern, responsive websites tailored to individual business needs.
+              </p>
+            </div>
+            <footer class="pt-gutter-md border-t border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+              <a href="#contact" onclick="selectSubject(&#39;Website Design &amp; Development&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-deep-burgundy dark:text-cream hover:underline">
+                <span data-design-text-token="label-lg" data-i18n="srv_1_cta">Start a Web Project</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Service 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg matte-burgundy-glass border border-light-outline-variant dark:border-dark-outline-variant hover:border-deep-burgundy dark:hover:border-burgundy-elevated transition-colors duration-state-change p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream">02</span>
+                <div class="w-10 h-10 rounded-md bg-deep-burgundy/10 dark:bg-deep-burgundy/40 border border-deep-burgundy/30 flex items-center justify-center text-deep-burgundy dark:text-cream">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">hub</span>
+                </div>
+              </div>
+              <h3 data-design-text-token="title-lg" data-i18n="srv_2_title" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Business Digital Solutions</h3>
+              <p data-design-text-token="body-md" data-i18n="srv_2_desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                Help businesses establish and improve their digital presence through practical and creative digital solutions.
+              </p>
+            </div>
+            <footer class="pt-gutter-md border-t border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+              <a href="#contact" onclick="selectSubject(&#39;Business Digital Solutions&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-deep-burgundy dark:text-cream hover:underline">
+                <span data-design-text-token="label-lg" data-i18n="srv_2_cta">Explore Business Solutions</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Service 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg matte-burgundy-glass border border-light-outline-variant dark:border-dark-outline-variant hover:border-deep-burgundy dark:hover:border-burgundy-elevated transition-colors duration-state-change p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream">03</span>
+                <div class="w-10 h-10 rounded-md bg-deep-burgundy/10 dark:bg-deep-burgundy/40 border border-deep-burgundy/30 flex items-center justify-center text-deep-burgundy dark:text-cream">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">badge</span>
+                </div>
+              </div>
+              <h3 data-design-text-token="title-lg" data-i18n="srv_3_title" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Personal Digital Presence</h3>
+              <p data-design-text-token="body-md" data-i18n="srv_3_desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                Create professional online identities for freelancers, creators and independent professionals.
+              </p>
+            </div>
+            <footer class="pt-gutter-md border-t border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+              <a href="#contact" onclick="selectSubject(&#39;Personal Digital Presence&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-deep-burgundy dark:text-cream hover:underline">
+                <span data-design-text-token="label-lg" data-i18n="srv_3_cta">Build Your Presence</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+
+          <!-- Service 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-lg matte-burgundy-glass border border-light-outline-variant dark:border-dark-outline-variant hover:border-deep-burgundy dark:hover:border-burgundy-elevated transition-colors duration-state-change p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream">04</span>
+                <div class="w-10 h-10 rounded-md bg-deep-burgundy/10 dark:bg-deep-burgundy/40 border border-deep-burgundy/30 flex items-center justify-center text-deep-burgundy dark:text-cream">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">deployed_code</span>
+                </div>
+              </div>
+              <h3 data-design-text-token="title-lg" data-i18n="srv_4_title" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Creative Digital Experiences</h3>
+              <p data-design-text-token="body-md" data-i18n="srv_4_desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+                Develop visually engaging and functional digital experiences that combine creativity and technology.
+              </p>
+            </div>
+            <footer class="pt-gutter-md border-t border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+              <a href="#contact" onclick="selectSubject(&#39;Creative Digital Experiences&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-deep-burgundy dark:text-cream hover:underline">
+                <span data-design-text-token="label-lg" data-i18n="srv_4_cta">Discuss a Concept</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. SELECTED WORK / PORTFOLIO -->
+    <section id="projects" class="relative overflow-hidden matte-burgundy-section-glow py-16 lg:py-24 border-b border-light-outline-variant/60 dark:border-burgundy-elevated/30">
+      <div class="relative max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream uppercase">03 / <span data-i18n="work_kicker">Selected Work</span></span>
+            <h2 data-design-text-token="headline-lg" data-i18n="work_title" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+              Conceptual Studio Studies
+            </h2>
+          </div>
+          <p data-design-text-token="body-md" data-i18n="work_subtitle" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-md text-pretty">
+            Conceptual directions demonstrating ILKORA&#39;s approach to typography, interaction, and digital architecture.
+          </p>
+        </div>
+
+        <div id="portfolio-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg matte-burgundy-glass border border-light-outline-variant dark:border-dark-outline-variant hover:border-deep-burgundy dark:hover:border-cream/40 transition-colors duration-state-change overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="relative h-56 overflow-hidden border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBFHDiGWdSH_n0YC2d2u9yl8ntSL_6xJcDvuAp-pIuLni25A9BoJYucjjJjnB-u3kb0i-pTCsChZDuLb_uh-ALBZY8AMbE3ZWm02mzOigzwHLY8J8Ne9fa_cqI2yFEtD2qdDSLbLhhhCQ8lfSkRS36M2mbg_VYiGHacFqoWA2FHds_LeECqYpIFjiKEa95l0ruQQ_nodzv5tv8j19pipDY-BeAwR0xOAsE4ShfyxKtMrTha_dbbnza_X0NplrpatQETg" alt="Monolith Editorial Platform" class="w-full h-full object-cover">
+                <span data-design-text-token="label-sm" class="absolute top-3 start-3 px-2.5 py-1 rounded-full bg-obsidian/80 backdrop-blur-md text-cream border border-cream/20 font-label text-label-sm">Conceptual Placeholder</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream">Conceptual Study • Web Architecture</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Monolith Editorial Platform</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">A quiet, typography-led publishing platform designed for independent cultural journals and long-form reading.</p>
+              </div>
+            </div>
+            <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm">
+              <button type="button" onclick="openProjectModal(&#39;monolith-editorial&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-deep-burgundy dark:text-cream hover:underline">
+                <span>View Concept Details</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+        
+          <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg matte-burgundy-glass border border-light-outline-variant dark:border-dark-outline-variant hover:border-deep-burgundy dark:hover:border-cream/40 transition-colors duration-state-change overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="relative h-56 overflow-hidden border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDLV-rnuQl_jpPI2ntUzEWmpCLTcJSkagSALr5STAd_o64wDx0LjR9_zOyscBYYZ5PJLIfTDx7NdaDt1K44ehV6GMT9c6COKsOD3lnDkDcUpKLA4SCbsWedAt58Fo65wQKHiyY3rEIuZNrs6B_510sD5pzDzT9nJMsgBIYisQpSHJaLEFdBp67SCSRCVSiyNUXk3w8w0xAYoigkRAU_7BkXLBpc293Z3Vkt4GUhYbtQxWqVqr0H0BaVL6C6TrD3GBrX" alt="Vespera Personal Presence" class="w-full h-full object-cover">
+                <span data-design-text-token="label-sm" class="absolute top-3 start-3 px-2.5 py-1 rounded-full bg-obsidian/80 backdrop-blur-md text-cream border border-cream/20 font-label text-label-sm">Conceptual Placeholder</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream">Conceptual Study • Personal Identity</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Vespera Personal Presence</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">An understated digital portfolio and inquiry hub tailored for independent architects and creative directors.</p>
+              </div>
+            </div>
+            <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm">
+              <button type="button" onclick="openProjectModal(&#39;atelier-identity&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-deep-burgundy dark:text-cream hover:underline">
+                <span>View Concept Details</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+        
+          <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg matte-burgundy-glass border border-light-outline-variant dark:border-dark-outline-variant hover:border-deep-burgundy dark:hover:border-cream/40 transition-colors duration-state-change overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="relative h-56 overflow-hidden border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBSU5lyilykgsYaCEd_ETOUYqE304UXS4KVtUH58xDKULXwldyM9oqhiLiWKVvKroLYoLZL_1F0_TXoc-ZTSH7Fmwy7T9WOx5tO2HWP5HaFq7rdCmL5jENLZx-cRTlHk0IgwCCwtrL5ZNpgPXshKFhvqFItjjSv96-L3hwps0_XTU_3PtfBPHj28d_dkrcAWexphHhFomdTpzETFCyRMElBjv34jF5W5WJGxrx7YsTtnmhPugn_KVT0bNedHfyiH9Wf" alt="Aetheris Digital System" class="w-full h-full object-cover">
+                <span data-design-text-token="label-sm" class="absolute top-3 start-3 px-2.5 py-1 rounded-full bg-obsidian/80 backdrop-blur-md text-cream border border-cream/20 font-label text-label-sm">Conceptual Placeholder</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream">Conceptual Study • Creative Tech</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">Aetheris Digital System</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">A modern interactive product showcase pairing matte dark surfaces with tactile frosted-glass controls.</p>
+              </div>
+            </div>
+            <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm">
+              <button type="button" onclick="openProjectModal(&#39;kinetix-system&#39;)" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-deep-burgundy dark:text-cream hover:underline">
+                <span>View Concept Details</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. OUR PROCESS -->
+    <section id="process" class="py-16 lg:py-24 border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream uppercase">04 / <span data-i18n="process_kicker">Methodology</span></span>
+          <h2 data-design-text-token="headline-lg" data-i18n="process_title" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface">
+            Our Process
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-gutter-md">
+          <div class="rounded-lg matte-burgundy-glass border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream">01</span>
+            <h3 data-design-text-token="title-md" data-i18n="proc_1_title" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Discovery</h3>
+            <p data-design-text-token="body-md" data-i18n="proc_1_desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Understanding the client&#39;s needs, goals and vision.</p>
+          </div>
+          <div class="rounded-lg matte-burgundy-glass border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream">02</span>
+            <h3 data-design-text-token="title-md" data-i18n="proc_2_title" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Strategy</h3>
+            <p data-design-text-token="body-md" data-i18n="proc_2_desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Planning the direction and defining the right solution.</p>
+          </div>
+          <div class="rounded-lg matte-burgundy-glass border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream">03</span>
+            <h3 data-design-text-token="title-md" data-i18n="proc_3_title" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Design</h3>
+            <p data-design-text-token="body-md" data-i18n="proc_3_desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Creating a thoughtful and distinctive visual experience.</p>
+          </div>
+          <div class="rounded-lg matte-burgundy-glass border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream">04</span>
+            <h3 data-design-text-token="title-md" data-i18n="proc_4_title" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Development</h3>
+            <p data-design-text-token="body-md" data-i18n="proc_4_desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Turning the approved design into a functional digital product.</p>
+          </div>
+          <div class="rounded-lg matte-burgundy-glass border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream">05</span>
+            <h3 data-design-text-token="title-md" data-i18n="proc_5_title" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Delivery</h3>
+            <p data-design-text-token="body-md" data-i18n="proc_5_desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Final review, refinement and project handover.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. CONTACT & CONNECT -->
+    <section id="contact" class="relative overflow-hidden matte-burgundy-section-glow py-16 lg:py-24">
+      <div class="relative max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream uppercase">05 / <span data-i18n="contact_kicker">Connect</span></span>
+            <h2 data-design-text-token="headline-lg" data-i18n="contact_title" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+              Let&#39;s Create Something Meaningful.
+            </h2>
+          </div>
+
+          <p data-design-text-token="body-lg" data-i18n="contact_subtext" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+            Have a project in mind or looking for a digital partner? Let&#39;s connect and explore what&#39;s possible.
+          </p>
+
+          <div class="flex flex-col gap-gutter-md pt-2">
+            <a href="mailto:ilkaygh95@gmail.com" class="inline-flex items-center justify-between gap-gutter-md p-gutter-md rounded-md matte-burgundy-glass border border-light-outline-variant dark:border-dark-outline-variant hover:border-deep-burgundy dark:hover:border-cream/40 transition-colors duration-state-change">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-[20px] text-deep-burgundy dark:text-cream" aria-hidden="true">mail</span>
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-sm" data-i18n="contact_email_label" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Direct Email</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">ilkaygh95@gmail.com</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">arrow_outward</span>
+            </a>
+
+            <a href="https://www.linkedin.com/in/selma-ghoreishi-284273459/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-between gap-gutter-md p-gutter-md rounded-md matte-burgundy-glass border border-light-outline-variant dark:border-dark-outline-variant hover:border-deep-burgundy dark:hover:border-cream/40 transition-colors duration-state-change">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-[20px] text-deep-burgundy dark:text-cream" aria-hidden="true">person</span>
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-sm" data-i18n="contact_linkedin_label" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">LinkedIn</span>
+                  <span data-design-text-token="title-md" data-i18n="contact_linkedin_val" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Selma Ghoreishi</span>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-on-surface-variant" aria-hidden="true">open_in_new</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Functional Project Inquiry Form -->
+        <div class="lg:col-span-7">
+          <form id="contact-form" class="rounded-lg matte-burgundy-glass border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-lg" data-i18n="form_name" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Name</span>
+                <input id="form-name-input" name="name" type="text" required placeholder="Your full name" class="w-full rounded-md bg-light-surface/40 dark:bg-obsidian/35 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/60 dark:placeholder:text-dark-on-surface-variant/50 px-gutter-md py-3 font-body text-body-md focus:border-deep-burgundy dark:focus:border-cream focus:ring-1 focus:ring-deep-burgundy dark:focus:ring-cream">
+              </label>
+
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-lg" data-i18n="form_email" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Email</span>
+                <input id="form-email-input" name="email" type="email" required placeholder="you@domain.com" class="w-full rounded-md bg-light-surface/40 dark:bg-obsidian/35 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/60 dark:placeholder:text-dark-on-surface-variant/50 px-gutter-md py-3 font-body text-body-md focus:border-deep-burgundy dark:focus:border-cream focus:ring-1 focus:ring-deep-burgundy dark:focus:ring-cream">
+              </label>
+            </div>
+
+            <label class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-lg" data-i18n="form_subject" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Subject / Project Type</span>
+              <select id="form-subject-input" name="subject" class="w-full rounded-md bg-light-surface/40 dark:bg-obsidian/35 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface px-gutter-md py-3 font-body text-body-md focus:border-deep-burgundy dark:focus:border-cream focus:ring-1 focus:ring-deep-burgundy dark:focus:ring-cream">
+                <option value="Website Design &amp; Development">Website Design &amp; Development</option>
+                <option value="Business Digital Solutions">Business Digital Solutions</option>
+                <option value="Personal Digital Presence">Personal Digital Presence</option>
+                <option value="Creative Digital Experiences">Creative Digital Experiences</option>
+                <option value="General Inquiry">General Inquiry</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-lg" data-i18n="form_message" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Message</span>
+              <textarea id="form-message-input" name="message" rows="4" required placeholder="Tell us about your project, timeline, and goals..." class="w-full rounded-md bg-light-surface/40 dark:bg-obsidian/35 backdrop-blur-md border border-light-outline-variant dark:border-dark-outline text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant/60 dark:placeholder:text-dark-on-surface-variant/50 px-gutter-md py-3 font-body text-body-md focus:border-deep-burgundy dark:focus:border-cream focus:ring-1 focus:ring-deep-burgundy dark:focus:ring-cream"></textarea>
+            </label>
+
+            <div id="form-feedback" hidden role="status" class="rounded-md p-gutter-md border text-body-md font-body"></div>
+
+            <div class="flex items-center justify-end">
+              <button id="form-submit-btn" type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded-md bg-deep-burgundy/90 hover:bg-burgundy-elevated active:bg-burgundy-dark backdrop-blur-md text-warm-white border border-burgundy-elevated/60 transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+                <span data-design-text-token="label-lg" data-i18n="form_submit" class="font-label text-label-lg">Send Inquiry</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- G. FOOTER -->
+  <footer class="border-t border-light-outline-variant/60 dark:border-dark-outline-variant/60 bg-light-surface-container-low/45 dark:bg-dark-surface-container-low/35 backdrop-blur-2xl">
+    <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+      <div class="md:col-span-5 flex flex-col gap-gutter-md items-start">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrByRY75Q-TjZVYC-tcH8sEFyX8ZGDKwaU-4y70rGDCuqwL-jZyt_jG55oLJuKI6Z1Nb6c5CPq1UYn8639n3Dn4_zJ1KyPhm_0ZLxQKSVuNLur2HFtu8ccmx8Az1_OfTPb0o3bQOh4pFKwywZWU7ciOyqdgUY62qCvDArfOanFNw393LD22dj4ZFD9HSTkoYPO3BVVRuPO6Uwyy1kfhaGGjjh9xtnee_rH1PqWxEqLMuhiji2ik" alt="ILKORA" class="ilkora-logo h-7 w-auto object-contain" data-stitch-original-src="1f6b83cd210c37c6===../../images/ilkora_logo.png">
+        <p data-design-text-token="body-md" data-i18n="footer_desc" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-sm text-pretty">
+          An independent digital design and creative technology studio crafting thoughtful, functional digital identities.
+        </p>
+      </div>
+
+      <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-sm" data-i18n="footer_nav_heading" class="font-label text-label-sm text-deep-burgundy dark:text-cream uppercase mb-1">Navigation</span>
+        <a href="#home" data-i18n="nav_home" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-deep-burgundy dark:hover:text-pure-white">Home</a>
+        <a href="#about" data-i18n="nav_about" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-deep-burgundy dark:hover:text-pure-white">About</a>
+        <a href="#services" data-i18n="nav_services" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-deep-burgundy dark:hover:text-pure-white">Services</a>
+        <a href="#projects" data-i18n="nav_projects" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-deep-burgundy dark:hover:text-pure-white">Projects</a>
+        <a href="#contact" data-i18n="nav_contact" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-deep-burgundy dark:hover:text-pure-white">Contact</a>
+      </div>
+
+      <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-sm" data-i18n="footer_srv_heading" class="font-label text-label-sm text-deep-burgundy dark:text-cream uppercase mb-1">Services</span>
+        <a href="#services" data-i18n="srv_1_title" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-deep-burgundy dark:hover:text-pure-white">Website Design &amp; Development</a>
+        <a href="#services" data-i18n="srv_2_title" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-deep-burgundy dark:hover:text-pure-white">Business Digital Solutions</a>
+        <a href="#services" data-i18n="srv_3_title" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-deep-burgundy dark:hover:text-pure-white">Personal Digital Presence</a>
+        <a href="#services" data-i18n="srv_4_title" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-deep-burgundy dark:hover:text-pure-white">Creative Digital Experiences</a>
+      </div>
+
+      <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-sm" data-i18n="footer_connect_heading" class="font-label text-label-sm text-deep-burgundy dark:text-cream uppercase mb-1">Connect</span>
+        <a href="mailto:ilkaygh95@gmail.com" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-deep-burgundy dark:hover:text-pure-white break-all">ilkaygh95@gmail.com</a>
+        <a href="https://www.linkedin.com/in/selma-ghoreishi-284273459/" target="_blank" rel="noopener noreferrer" data-i18n="contact_linkedin_label" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-deep-burgundy dark:hover:text-pure-white">LinkedIn</a>
+      </div>
+    </div>
+
+    <div class="border-t border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-gutter-xl py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <span data-design-text-token="label-sm" data-i18n="footer_copy" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">© 2026 ILKORA Studio. All rights reserved.</span>
+        <span data-design-text-token="label-sm" data-i18n="footer_note" class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Independent Digital Design &amp; Creative Studio</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div id="project-modal" hidden class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-obsidian/80 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="w-full max-w-2xl rounded-xl bg-light-surface dark:bg-dark-surface border border-light-outline-variant dark:border-dark-outline p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-lg max-h-[90vh] overflow-y-auto">
+      <div class="flex items-start justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span id="modal-category" data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream uppercase"></span>
+          <h3 id="modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface"></h3>
+        </div>
+        <button type="button" onclick="closeProjectModal()" class="w-9 h-9 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-center text-light-on-surface dark:text-dark-on-surface" aria-label="Close project details">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <img id="modal-image" src alt class="w-full h-56 object-cover rounded-lg border border-light-outline-variant dark:border-dark-outline-variant">
+      <p id="modal-details" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty"></p>
+      <div class="flex items-center justify-end gap-gutter-md pt-gutter-sm border-t border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+        <button type="button" onclick="inquireFromModal()" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-3 rounded-md bg-deep-burgundy hover:bg-burgundy-elevated text-warm-white font-label text-label-lg">
+          <span data-i18n="modal_cta">Discuss a Similar Direction</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="603c91410e312f36===../../images/study_editorial_platform.jpg|||c1f9c5b0b146674f===../../images/study_creative_identity.jpg|||6064d673fae5b968===../../images/study_interactive_system.jpg">
+    let currentLang = 'en';
+
+    const PROJECTS = [
+      {
+        id: 'monolith-editorial',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCsVXWRTiRpz3VSmcnZdkrwCv8cmJhmLw30NGaDQh-PHJNOoCsPEgs14yXVGEGHGxy4xoTmdOHPVriSG5wPppOojCUwWadtxJz_QVZYHIhaPhScmhQL-BglDzW_btcrUkjEniTwN8FaNAHpfwtE5FoG8qX8Apxi4b3J2lBGVZkP0NRl-JLrrr0JJylKPCMeWyk3QhcbnKBdFr44CfAG-UclOI545l3RxiQsY4oJwCqSiq7F3-LrKBVYixGb4hMECDPVhA',
+        en: {
+          title: 'Monolith Editorial Platform',
+          category: 'Conceptual Study • Web Architecture',
+          badge: 'Conceptual Placeholder',
+          desc: 'A quiet, typography-led publishing platform designed for independent cultural journals and long-form reading.',
+          details: 'Conceptual studio exploration demonstrating how generous negative space, disciplined serif/sans pairing, and subtle frosted glass navigation support distraction-free reading across desktop and mobile.'
+        },
+        fa: {
+          title: 'پلتفرم تحریریه مونولیت',
+          category: 'مطالعه مفهومی • معماری وب',
+          badge: 'نمونه مفهومی',
+          desc: 'یک پلتفرم نشر دیجیتال آرام و تایپوگرافی‌محور برای نشریات مستقل و مطالعه متون بلند.',
+          details: 'پژوهش مفهومی استودیو که نشان می‌دهد چگونه فضای خالی حساب‌شده، ترکیب دقیق فونت و ناوبری شیشه‌ای ملایم تجربه‌ای خوانا و بدون حواس‌پرتی را در دسکتاپ و موبایل فراهم می‌کند.'
+        }
+      },
+      {
+        id: 'atelier-identity',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrCC8zrQzoUpVfqR6dHrqpdyZ_MvUpnkm-tjDtK1fGSYqetdyrd5CVcrUEJJ7QPhaZX_CGKh0GFbxNabhb__o1nQamfoyhIJW3cMcSM5rrtIllR5tMZI4Gt8GMB-sG0PzronJip6cqoeN-fPUBd8WjkUkvPfRNqL5v8tokiRzAfuVLtEpttSgonoZ8e2d4zvRPrHxj-RN6vRkpclE86YdgaDEnyXkmvXkZiLwCPz95EjfP9Noo7F-sDJR0Er8JyslCFo',
+        en: {
+          title: 'Vespera Personal Presence',
+          category: 'Conceptual Study • Personal Identity',
+          badge: 'Conceptual Placeholder',
+          desc: 'An understated digital portfolio and inquiry hub tailored for independent architects and creative directors.',
+          details: 'Conceptual study exploring modular case-study presentation, restrained burgundy interaction cues, and bilingual layout parity for independent practitioners.'
+        },
+        fa: {
+          title: 'هویت دیجیتال وسپرا',
+          category: 'مطالعه مفهومی • پرسونال برندینگ',
+          badge: 'نمونه مفهومی',
+          desc: 'یک پورتفولیو و پایگاه ارتباطی مینیمال طراحی‌شده برای معماران مستقل و مدیران خلاقیت.',
+          details: 'مطالعه مفهومی برای نمایش ماژولار پروژه‌ها، جزئیات تعاملی زرشکی تیره و هم‌ترازی دو زبانه برای متخصصان مستقل.'
+        }
+      },
+      {
+        id: 'kinetix-system',
+        image: 'https://lh3.googleusercontent.com/aida/ALJJyrBOhtI8izujB5L1vl7QuruY7a_u_UDdxmn8I6Jl0Kt4Z8bFMTLSgDaM2B27ccI5M-oHk8qhSWlyy21yHSUkqSTLPTJqITfoRhslHRAnfIYgzFLhZ80K5Wp6K1pTyYCvQJrla-yXWIurl5lMKBLJT6j4a5e4Es4rtn5K-guD-IAQjHLLYMpyqjXTN7HerSxXAG50F1_Ixbs0hE9QYKVR_KCBb2_4GdgOgg-D_Ss0kLaE22sc8ZsTMVBk4FH60NkpSQj5',
+        en: {
+          title: 'Aetheris Digital System',
+          category: 'Conceptual Study • Creative Tech',
+          badge: 'Conceptual Placeholder',
+          desc: 'A modern interactive product showcase pairing matte dark surfaces with tactile frosted-glass controls.',
+          details: 'Conceptual technology experience balancing performance, accessible contrast, and refined geometric structure for emerging digital ventures.'
+        },
+        fa: {
+          title: 'سیستم دیجیتال اتریس',
+          category: 'مطالعه مفهومی • فناوری خلاقانه',
+          badge: 'نمونه مفهومی',
+          desc: 'ویترین تعاملی مدرن با ترکیب سطوح مات تیره و کنترل‌های شیشه‌ای مات.',
+          details: 'تجربه مفهومی فناوری که تعادل میان سرعت، کنتراست استاندارد و ساختار هندسی دقیق را برای کسب‌وکارهای دیجیتال به نمایش می‌گذارد.'
+        }
+      }
+    ];
+
+    const I18N = {
+      en: {
+        nav_home: 'Home', nav_about: 'About', nav_services: 'Services', nav_projects: 'Projects', nav_contact: 'Contact', nav_portal: 'Invitation',
+        hero_headline: 'Designing Digital Experiences.<br>Building Meaningful Connections.',
+        hero_subtext: 'We bring ideas to life through thoughtful design, modern technology and digital solutions.',
+        hero_cta_work: 'Explore Our Work', hero_cta_connect: "Let's Connect",
+        hero_card_kicker: 'Independent Studio',
+        hero_card_body: 'Digital design, modern web architecture, and purposeful identity systems crafted for businesses, creators, and independent professionals.',
+        hero_stat_1_label: 'Focus', hero_stat_1_val: 'Design & Tech',
+        hero_stat_2_label: 'Languages', hero_stat_2_val: 'EN / فارسی',
+        about_kicker: 'Philosophy', about_title: 'Thoughtful Ideas, Built to Endure',
+        about_p1: 'At ILKORA, we believe great digital experiences begin with thoughtful ideas.',
+        about_p2: 'We combine creative thinking, purposeful design and technology to create digital experiences that are both meaningful and functional.',
+        about_p3: 'Our approach focuses on understanding people, solving problems and building digital identities that stand out.',
+        services_kicker: 'Capabilities', services_title: 'Studio Services',
+        services_subtitle: 'Focused digital craft tailored for businesses, creators, and independent professionals.',
+        srv_1_title: 'Website Design & Development', srv_1_desc: 'Design and develop modern, responsive websites tailored to individual business needs.', srv_1_cta: 'Start a Web Project',
+        srv_2_title: 'Business Digital Solutions', srv_2_desc: 'Help businesses establish and improve their digital presence through practical and creative digital solutions.', srv_2_cta: 'Explore Business Solutions',
+        srv_3_title: 'Personal Digital Presence', srv_3_desc: 'Create professional online identities for freelancers, creators and independent professionals.', srv_3_cta: 'Build Your Presence',
+        srv_4_title: 'Creative Digital Experiences', srv_4_desc: 'Develop visually engaging and functional digital experiences that combine creativity and technology.', srv_4_cta: 'Discuss a Concept',
+        work_kicker: 'Selected Work', work_title: 'Conceptual Studio Studies',
+        work_subtitle: "Conceptual directions demonstrating ILKORA's approach to typography, interaction, and digital architecture.",
+        process_kicker: 'Methodology', process_title: 'Our Process',
+        proc_1_title: 'Discovery', proc_1_desc: "Understanding the client's needs, goals and vision.",
+        proc_2_title: 'Strategy', proc_2_desc: 'Planning the direction and defining the right solution.',
+        proc_3_title: 'Design', proc_3_desc: 'Creating a thoughtful and distinctive visual experience.',
+        proc_4_title: 'Development', proc_4_desc: 'Turning the approved design into a functional digital product.',
+        proc_5_title: 'Delivery', proc_5_desc: 'Final review, refinement and project handover.',
+        contact_kicker: 'Connect', contact_title: "Let's Create Something Meaningful.",
+        contact_subtext: "Have a project in mind or looking for a digital partner? Let's connect and explore what's possible.",
+        contact_email_label: 'Direct Email', contact_linkedin_label: 'LinkedIn', contact_linkedin_val: 'Selma Ghoreishi',
+        form_name: 'Name', form_email: 'Email', form_subject: 'Subject / Project Type', form_message: 'Message', form_submit: 'Send Inquiry',
+        footer_desc: 'An independent digital design and creative technology studio crafting thoughtful, functional digital identities.',
+        footer_nav_heading: 'Navigation', footer_srv_heading: 'Services', footer_connect_heading: 'Connect',
+        footer_copy: '© 2026 ILKORA Studio. All rights reserved.', footer_note: 'Independent Digital Design & Creative Studio',
+        modal_cta: 'Discuss a Similar Direction', view_details: 'View Concept Details'
+      },
+      fa: {
+        nav_home: 'خانه', nav_about: 'درباره ما', nav_services: 'خدمات', nav_projects: 'پروژه‌ها', nav_contact: 'تماس', nav_portal: 'دعوت‌نامه',
+        hero_headline: 'طراحی تجربه‌های دیجیتال.<br>ساخت ارتباطات معنادار.',
+        hero_subtext: 'ما ایده‌ها را از طریق طراحی هدفمند، فناوری مدرن و راهکارهای دیجیتال به واقعیت تبدیل می‌کنیم.',
+        hero_cta_work: 'مشاهده آثار', hero_cta_connect: 'شروع گفتگو',
+        hero_card_kicker: 'استودیو مستقل',
+        hero_card_body: 'طراحی دیجیتال، معماری مدرن وب و سیستم‌های هویت بصری هدفمند برای کسب‌وکارها، خالقان محتوا و متخصصان مستقل.',
+        hero_stat_1_label: 'تمرکز', hero_stat_1_val: 'طراحی و فناوری',
+        hero_stat_2_label: 'زبان‌ها', hero_stat_2_val: 'EN / فارسی',
+        about_kicker: 'فلسفه ما', about_title: 'ایده‌های اندیشیده، ساخته برای ماندگاری',
+        about_p1: 'در ILKORA، ما باور داریم تجربه‌های دیجیتال بزرگ از ایده‌های حساب‌شده آغاز می‌شوند.',
+        about_p2: 'ما تفکر خلاقانه، طراحی هدفمند و فناوری را ترکیب می‌کنیم تا تجربه‌های دیجیتالی معنادار و کاربردی بسازیم.',
+        about_p3: 'رویکرد ما بر درک انسان‌ها، حل مسائل و ساخت هویت‌های دیجیتال متمایز متمرکز است.',
+        services_kicker: 'توانمندی‌ها', services_title: 'خدمات استودیو',
+        services_subtitle: 'طراحی و توسعه دیجیتال متمرکز برای کسب‌وکارها، خالقان محتوا و متخصصان مستقل.',
+        srv_1_title: 'طراحی و توسعه وب‌سایت', srv_1_desc: 'طراحی و توسعه وب‌سایت‌های مدرن و واکنش‌گرا متناسب با نیازهای اختصاصی هر کسب‌وکار.', srv_1_cta: 'شروع پروژه وب',
+        srv_2_title: 'راهکارهای دیجیتال کسب‌وکار', srv_2_desc: 'کمک به کسب‌وکارها برای ایجاد و ارتقای حضور دیجیتال از طریق راهکارهای خلاقانه و کاربردی.', srv_2_cta: 'بررسی راهکارها',
+        srv_3_title: 'حضور دیجیتال شخصی', srv_3_desc: 'خلق هویت آنلاین حرفه‌ای برای فریلنسرها، خالقان اثر و متخصصان مستقل.', srv_3_cta: 'ساخت هویت شخصی',
+        srv_4_title: 'تجربه‌های خلاقانه دیجیتال', srv_4_desc: 'توسعه تجربه‌های دیجیتال چشم‌نواز و کاربردی با ترکیب خلاقیت و فناوری.', srv_4_cta: 'گفتگو درباره ایده',
+        work_kicker: 'آثار برگزیده', work_title: 'مطالعات مفهومی استودیو',
+        work_subtitle: 'نمونه‌های مفهومی که رویکرد ILKORA به تایپوگرافی، تعامل و معماری دیجیتال را نمایش می‌دهند.',
+        process_kicker: 'روش کار', process_title: 'فرآیند ما',
+        proc_1_title: 'کشف و شناخت', proc_1_desc: 'درک نیازها، اهداف و چشم‌انداز کارفرما.',
+        proc_2_title: 'استراتژی', proc_2_desc: 'برنامه‌ریزی مسیر و تعریف راهکار مناسب.',
+        proc_3_title: 'طراحی', proc_3_desc: 'خلق یک تجربه بصری دقیق و متمایز.',
+        proc_4_title: 'توسعه', proc_4_desc: 'تبدیل طراحی تاییدشده به یک محصول دیجیتال کاربردی.',
+        proc_5_title: 'تحویل', proc_5_desc: 'بازبینی نهایی، ظریف‌کاری و تحویل پروژه.',
+        contact_kicker: 'ارتباط', contact_title: 'بیایید چیزی معنادار بسازیم.',
+        contact_subtext: 'پروژه‌ای در ذهن دارید یا به دنبال یک شریک دیجیتال هستید؟ بیایید گفتگو کنیم و امکانات را بررسی کنیم.',
+        contact_email_label: 'ایمیل مستقیم', contact_linkedin_label: 'لینکدین', contact_linkedin_val: 'سلما قریشی',
+        form_name: 'نام', form_email: 'ایمیل', form_subject: 'موضوع / نوع پروژه', form_message: 'پیام', form_submit: 'ارسال درخواست',
+        footer_desc: 'یک استودیو مستقل طراحی دیجیتال و فناوری خلاق که هویت‌های دیجیتال کاربردی و معنادار می‌سازد.',
+        footer_nav_heading: 'ناوبری', footer_srv_heading: 'خدمات', footer_connect_heading: 'ارتباط',
+        footer_copy: '© ۲۰۲۶ استودیو ILKORA. تمامی حقوق محفوظ است.', footer_note: 'استودیو مستقل طراحی دیجیتال و خلاقیت',
+        modal_cta: 'گفتگو درباره مسیر مشابه', view_details: 'مشاهده جزئیات کانسپت'
+      }
+    };
+
+    function renderPortfolio() {
+      const grid = document.getElementById('portfolio-grid');
+      grid.innerHTML = PROJECTS.map(p => {
+        const t = p[currentLang];
+        const ctaText = I18N[currentLang].view_details;
+        return `
+          <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-lg matte-burgundy-glass border border-light-outline-variant dark:border-dark-outline-variant hover:border-deep-burgundy dark:hover:border-cream/40 transition-colors duration-state-change overflow-hidden flex flex-col justify-between">
+            <div>
+              <div class="relative h-56 overflow-hidden border-b border-light-outline-variant/60 dark:border-dark-outline-variant/60">
+                <img src="${p.image}" alt="${t.title}" class="w-full h-full object-cover">
+                <span data-design-text-token="label-sm" class="absolute top-3 start-3 px-2.5 py-1 rounded-full bg-obsidian/80 backdrop-blur-md text-cream border border-cream/20 font-label text-label-sm">${t.badge}</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-burgundy dark:text-cream">${t.category}</span>
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface dark:text-dark-on-surface">${t.title}</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">${t.desc}</p>
+              </div>
+            </div>
+            <div class="px-gutter-lg pb-gutter-lg pt-gutter-sm">
+              <button type="button" onclick="openProjectModal('${p.id}')" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-deep-burgundy dark:text-cream hover:underline">
+                <span>${ctaText}</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function toggleLanguage() {
+      currentLang = currentLang === 'en' ? 'fa' : 'en';
+      const html = document.documentElement;
+      html.lang = currentLang;
+      html.dir = currentLang === 'fa' ? 'rtl' : 'ltr';
+      document.getElementById('lang-label').textContent = currentLang === 'en' ? 'FA' : 'EN';
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (I18N[currentLang][key]) el.innerHTML = I18N[currentLang][key];
+      });
+      renderPortfolio();
+    }
+
+    function toggleTheme() {
+      const html = document.documentElement;
+      const isDark = html.classList.toggle('dark');
+      document.getElementById('theme-icon').textContent = isDark ? 'light_mode' : 'dark_mode';
+    }
+
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      menu.hidden = !menu.hidden;
+    }
+
+    function closeMobileMenu() {
+      document.getElementById('mobile-menu').hidden = true;
+    }
+
+    function selectSubject(val) {
+      const sel = document.getElementById('form-subject-input');
+      if (sel) sel.value = val;
+    }
+
+    let activeModalProject = null;
+    function openProjectModal(id) {
+      const p = PROJECTS.find(item => item.id === id);
+      if (!p) return;
+      activeModalProject = p;
+      const t = p[currentLang];
+      document.getElementById('modal-category').textContent = t.category;
+      document.getElementById('modal-title').textContent = t.title;
+      document.getElementById('modal-image').src = p.image;
+      document.getElementById('modal-image').alt = t.title;
+      document.getElementById('modal-details').textContent = t.details;
+      document.getElementById('project-modal').hidden = false;
+    }
+
+    function closeProjectModal() {
+      document.getElementById('project-modal').hidden = true;
+    }
+
+    function inquireFromModal() {
+      closeProjectModal();
+      if (activeModalProject) {
+        selectSubject('Creative Digital Experiences');
+      }
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    document.getElementById('contact-form').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const btn = document.getElementById('form-submit-btn');
+      const feedback = document.getElementById('form-feedback');
+      const name = document.getElementById('form-name-input').value.trim();
+      const email = document.getElementById('form-email-input').value.trim();
+      const subject = document.getElementById('form-subject-input').value;
+      const message = document.getElementById('form-message-input').value.trim();
+
+      btn.disabled = true;
+      btn.classList.add('opacity-70');
+      feedback.hidden = true;
+
+      try {
+        const res = await fetch('https://formsubmit.co/ajax/ilkaygh95@gmail.com', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify({ name, email, _subject: `[ILKORA Inquiry] ${subject}`, message })
+        });
+        if (!res.ok) throw new Error('Request failed');
+        feedback.className = 'rounded-md p-gutter-md border border-success/50 bg-success/10 text-light-on-surface dark:text-dark-on-surface text-body-md font-body';
+        feedback.textContent = currentLang === 'fa'
+          ? 'پیام شما با موفقیت ارسال شد. به زودی با شما تماس می‌گیریم.'
+          : 'Thank you. Your inquiry has been sent and we will respond shortly.';
+        feedback.hidden = false;
+        e.target.reset();
+      } catch (err) {
+        feedback.className = 'rounded-md p-gutter-md border border-error/50 bg-error/10 text-light-on-surface dark:text-dark-on-surface text-body-md font-body';
+        feedback.innerHTML = currentLang === 'fa'
+          ? 'ارسال فرم در این محیط امکان‌پذیر نشد. لطفاً مستقیماً به <a href="mailto:ilkaygh95@gmail.com" class="underline font-bold">ilkaygh95@gmail.com</a> ایمیل بزنید.'
+          : 'Unable to submit right now. Please email us directly at <a href="mailto:ilkaygh95@gmail.com" class="underline font-bold">ilkaygh95@gmail.com</a>.';
+        feedback.hidden = false;
+      } finally {
+        btn.disabled = false;
+        btn.classList.remove('opacity-70');
+      }
+    });
+
+    renderPortfolio();
+  </script>
+
+
+</body></html>

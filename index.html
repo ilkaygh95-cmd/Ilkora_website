@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ILKORA — استودیو طراحی دیجیتال و خلاقیت</title>
+  <meta name="description" content="استودیو مستقل طراحی دیجیتال و فناوری خلاق که هویت‌های دیجیتال کاربردی و معنادار می‌سازد.">
+  <meta property="og:title" content="ILKORA — استودیو طراحی دیجیتال و خلاقیت">
+  <meta property="og:description" content="طراحی تجربه‌های دیجیتال. ساخت ارتباطات معنادار.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&family=Red+Hat+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page-title-key="page_title_studio">
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-link" aria-label="ILKORA Home">
+        <img src="assets/images/ilkora-logo.svg" alt="ILKORA" class="ilkora-logo logo-header">
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <a href="#home" data-i18n="nav_home" class="nav-link is-active">خانه</a>
+        <a href="#about" data-i18n="nav_about" class="nav-link">درباره ما</a>
+        <a href="#services" data-i18n="nav_services" class="nav-link">خدمات</a>
+        <a href="#projects" data-i18n="nav_projects" class="nav-link">پروژه‌ها</a>
+        <a href="#contact" data-i18n="nav_contact" class="nav-link">تماس</a>
+        <a href="welcome.html" data-i18n="nav_portal" class="nav-pill matte-burgundy-glass matte-burgundy-glass-hover">دعوت‌نامه</a>
+      </nav>
+
+      <div class="header-controls">
+        <button id="lang-toggle" type="button" class="lang-btn matte-burgundy-glass matte-burgundy-glass-hover" aria-label="Switch Language">
+          <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>
+          <span id="lang-label">EN</span>
+        </button>
+
+        <button id="theme-toggle" type="button" class="icon-btn matte-burgundy-glass matte-burgundy-glass-hover" aria-label="Toggle Light or Dark Mode">
+          <span id="theme-icon" aria-hidden="true"></span>
+        </button>
+
+        <button id="mobile-menu-btn" type="button" class="icon-btn menu-btn matte-burgundy-glass matte-burgundy-glass-hover" aria-label="Open Navigation Menu">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" hidden class="mobile-menu">
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#home" data-i18n="nav_home">خانه</a>
+        <a href="#about" data-i18n="nav_about">درباره ما</a>
+        <a href="#services" data-i18n="nav_services">خدمات</a>
+        <a href="#projects" data-i18n="nav_projects">پروژه‌ها</a>
+        <a href="#contact" data-i18n="nav_contact">تماس</a>
+        <a href="welcome.html" data-i18n="nav_portal" class="is-accent">دعوت‌نامه</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- A. HERO SECTION -->
+    <section id="home" class="hero-section matte-burgundy-backdrop">
+      <div class="glow-plane glow-hero-primary" aria-hidden="true"></div>
+      <div class="glow-plane glow-hero-secondary" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-main">
+          <div>
+            <img src="assets/images/ilkora-logo.svg" alt="ILKORA" class="ilkora-logo logo-hero">
+          </div>
+
+          <h1 data-i18n="hero_headline" class="text-display-lg">
+            طراحی تجربه‌های دیجیتال.<br>ساخت ارتباطات معنادار.
+          </h1>
+
+          <p data-i18n="hero_subtext" class="text-body-lg hero-subtext">
+            ما ایده‌ها را از طریق طراحی هدفمند، فناوری مدرن و راهکارهای دیجیتال به واقعیت تبدیل می‌کنیم.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#projects" class="btn btn-primary">
+              <span data-i18n="hero_cta_work">مشاهده آثار</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+            </a>
+
+            <a href="#contact" class="btn btn-secondary matte-burgundy-glass matte-burgundy-glass-hover">
+              <span data-i18n="hero_cta_connect">شروع گفتگو</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Editorial Studio Card -->
+        <div class="hero-aside-wrap">
+          <aside class="studio-card matte-burgundy-glass">
+            <div class="studio-card-top">
+              <span data-i18n="hero_card_kicker" class="text-label-sm kicker">استودیو مستقل</span>
+              <span class="studio-card-dot" aria-hidden="true"></span>
+            </div>
+            <p data-i18n="hero_card_body" class="text-body-md muted">
+              طراحی دیجیتال، معماری مدرن وب و سیستم‌های هویت بصری هدفمند برای کسب‌وکارها، خالقان محتوا و متخصصان مستقل.
+            </p>
+            <div class="studio-card-stats">
+              <div>
+                <span data-i18n="hero_stat_1_label" class="text-label-sm stat-label">تمرکز</span>
+                <span data-i18n="hero_stat_1_val" class="text-title-md">طراحی و فناوری</span>
+              </div>
+              <div>
+                <span data-i18n="hero_stat_2_label" class="text-label-sm stat-label">زبان‌ها</span>
+                <span data-i18n="hero_stat_2_val" class="text-title-md">EN / فارسی</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. ABOUT ILKORA -->
+    <section id="about" class="section">
+      <div class="container section-inner about-grid">
+        <div class="about-lead">
+          <span class="text-label-sm kicker">01 / <span data-i18n="about_kicker">فلسفه ما</span></span>
+          <h2 data-i18n="about_title" class="text-headline-lg">ایده‌های اندیشیده، ساخته برای ماندگاری</h2>
+        </div>
+
+        <div class="about-body">
+          <p data-i18n="about_p1" class="text-headline-md">
+            در ILKORA، ما باور داریم تجربه‌های دیجیتال بزرگ از ایده‌های حساب‌شده آغاز می‌شوند.
+          </p>
+          <div class="about-cols">
+            <p data-i18n="about_p2" class="text-body-lg muted">
+              ما تفکر خلاقانه، طراحی هدفمند و فناوری را ترکیب می‌کنیم تا تجربه‌های دیجیتالی معنادار و کاربردی بسازیم.
+            </p>
+            <p data-i18n="about_p3" class="text-body-lg muted">
+              رویکرد ما بر درک انسان‌ها، حل مسائل و ساخت هویت‌های دیجیتال متمایز متمرکز است.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. SERVICES -->
+    <section id="services" class="section matte-burgundy-section-glow">
+      <div class="container section-inner">
+        <div class="section-header section-header-split">
+          <div class="section-heading-group">
+            <span class="text-label-sm kicker">02 / <span data-i18n="services_kicker">توانمندی‌ها</span></span>
+            <h2 data-i18n="services_title" class="text-headline-lg">خدمات استودیو</h2>
+          </div>
+          <p data-i18n="services_subtitle" class="text-body-md section-subtitle">
+            طراحی و توسعه دیجیتال متمرکز برای کسب‌وکارها، خالقان محتوا و متخصصان مستقل.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1 -->
+          <article class="service-card matte-burgundy-glass matte-burgundy-glass-hover">
+            <div class="service-card-body">
+              <div class="service-card-top">
+                <span data-i18n="srv_1_num" class="text-label-sm kicker tabular">۰۱</span>
+                <div class="service-icon-box" aria-hidden="true">
+                  <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M8 14h4"/></svg>
+                </div>
+              </div>
+              <h3 data-i18n="srv_1_title" class="text-title-lg">طراحی و توسعه وب‌سایت</h3>
+              <p data-i18n="srv_1_desc" class="text-body-md muted">
+                طراحی و توسعه وب‌سایت‌های مدرن و واکنش‌گرا متناسب با نیازهای اختصاصی هر کسب‌وکار.
+              </p>
+            </div>
+            <div class="service-card-footer">
+              <a href="#contact" data-select-subject="Website Design & Development" class="text-action">
+                <span data-i18n="srv_1_cta">شروع پروژه وب</span>
+                <svg class="icon icon-directional" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 2 -->
+          <article class="service-card matte-burgundy-glass matte-burgundy-glass-hover">
+            <div class="service-card-body">
+              <div class="service-card-top">
+                <span data-i18n="srv_2_num" class="text-label-sm kicker tabular">۰۲</span>
+                <div class="service-icon-box" aria-hidden="true">
+                  <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="19" cy="18" r="2"/><path d="m6.7 7.3 3.1 2.7"/><path d="m17.3 7.3-3.1 2.7"/><path d="m6.7 16.7 3.1-2.7"/><path d="m17.3 16.7-3.1-2.7"/></svg>
+                </div>
+              </div>
+              <h3 data-i18n="srv_2_title" class="text-title-lg">راهکارهای دیجیتال کسب‌وکار</h3>
+              <p data-i18n="srv_2_desc" class="text-body-md muted">
+                کمک به کسب‌وکارها برای ایجاد و ارتقای حضور دیجیتال از طریق راهکارهای خلاقانه و کاربردی.
+              </p>
+            </div>
+            <div class="service-card-footer">
+              <a href="#contact" data-select-subject="Business Digital Solutions" class="text-action">
+                <span data-i18n="srv_2_cta">بررسی راهکارها</span>
+                <svg class="icon icon-directional" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 3 -->
+          <article class="service-card matte-burgundy-glass matte-burgundy-glass-hover">
+            <div class="service-card-body">
+              <div class="service-card-top">
+                <span data-i18n="srv_3_num" class="text-label-sm kicker tabular">۰۳</span>
+                <div class="service-icon-box" aria-hidden="true">
+                  <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><circle cx="12" cy="10" r="2.5"/><path d="M7.5 17a4.5 4.5 0 0 1 9 0"/></svg>
+                </div>
+              </div>
+              <h3 data-i18n="srv_3_title" class="text-title-lg">حضور دیجیتال شخصی</h3>
+              <p data-i18n="srv_3_desc" class="text-body-md muted">
+                خلق هویت آنلاین حرفه‌ای برای فریلنسرها، خالقان اثر و متخصصان مستقل.
+              </p>
+            </div>
+            <div class="service-card-footer">
+              <a href="#contact" data-select-subject="Personal Digital Presence" class="text-action">
+                <span data-i18n="srv_3_cta">ساخت هویت شخصی</span>
+                <svg class="icon icon-directional" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Service 4 -->
+          <article class="service-card matte-burgundy-glass matte-burgundy-glass-hover">
+            <div class="service-card-body">
+              <div class="service-card-top">
+                <span data-i18n="srv_4_num" class="text-label-sm kicker tabular">۰۴</span>
+                <div class="service-icon-box" aria-hidden="true">
+                  <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5Z"/><path d="m3 7 9 5 9-5"/><path d="M12 22V12"/></svg>
+                </div>
+              </div>
+              <h3 data-i18n="srv_4_title" class="text-title-lg">تجربه‌های خلاقانه دیجیتال</h3>
+              <p data-i18n="srv_4_desc" class="text-body-md muted">
+                توسعه تجربه‌های دیجیتال چشم‌نواز و کاربردی با ترکیب خلاقیت و فناوری.
+              </p>
+            </div>
+            <div class="service-card-footer">
+              <a href="#contact" data-select-subject="Creative Digital Experiences" class="text-action">
+                <span data-i18n="srv_4_cta">گفتگو درباره ایده</span>
+                <svg class="icon icon-directional" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. SELECTED WORK / PORTFOLIO -->
+    <section id="projects" class="section matte-burgundy-section-glow">
+      <div class="container section-inner">
+        <div class="section-header section-header-split">
+          <div class="section-heading-group">
+            <span class="text-label-sm kicker">03 / <span data-i18n="work_kicker">آثار برگزیده</span></span>
+            <h2 data-i18n="work_title" class="text-headline-lg">مطالعات مفهومی استودیو</h2>
+          </div>
+          <p data-i18n="work_subtitle" class="text-body-md section-subtitle">
+            نمونه‌های مفهومی که رویکرد ILKORA به تایپوگرافی، تعامل و معماری دیجیتال را نمایش می‌دهند.
+          </p>
+        </div>
+
+        <div id="portfolio-grid" class="portfolio-grid"></div>
+      </div>
+    </section>
+
+    <!-- E. OUR PROCESS -->
+    <section id="process" class="section">
+      <div class="container section-inner">
+        <div class="section-header">
+          <span class="text-label-sm kicker">04 / <span data-i18n="process_kicker">روش کار</span></span>
+          <h2 data-i18n="process_title" class="text-headline-lg">فرآیند ما</h2>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-card matte-burgundy-glass matte-burgundy-glass-hover">
+            <span data-i18n="proc_1_num" class="text-label-sm kicker tabular">۰۱</span>
+            <h3 data-i18n="proc_1_title" class="text-title-md">کشف و شناخت</h3>
+            <p data-i18n="proc_1_desc" class="text-body-md muted">درک نیازها، اهداف و چشم‌انداز کارفرما.</p>
+          </div>
+          <div class="process-card matte-burgundy-glass matte-burgundy-glass-hover">
+            <span data-i18n="proc_2_num" class="text-label-sm kicker tabular">۰۲</span>
+            <h3 data-i18n="proc_2_title" class="text-title-md">استراتژی</h3>
+            <p data-i18n="proc_2_desc" class="text-body-md muted">برنامه‌ریزی مسیر و تعریف راهکار مناسب.</p>
+          </div>
+          <div class="process-card matte-burgundy-glass matte-burgundy-glass-hover">
+            <span data-i18n="proc_3_num" class="text-label-sm kicker tabular">۰۳</span>
+            <h3 data-i18n="proc_3_title" class="text-title-md">طراحی</h3>
+            <p data-i18n="proc_3_desc" class="text-body-md muted">خلق یک تجربه بصری دقیق و متمایز.</p>
+          </div>
+          <div class="process-card matte-burgundy-glass matte-burgundy-glass-hover">
+            <span data-i18n="proc_4_num" class="text-label-sm kicker tabular">۰۴</span>
+            <h3 data-i18n="proc_4_title" class="text-title-md">توسعه</h3>
+            <p data-i18n="proc_4_desc" class="text-body-md muted">تبدیل طراحی تاییدشده به یک محصول دیجیتال کاربردی.</p>
+          </div>
+          <div class="process-card matte-burgundy-glass matte-burgundy-glass-hover">
+            <span data-i18n="proc_5_num" class="text-label-sm kicker tabular">۰۵</span>
+            <h3 data-i18n="proc_5_title" class="text-title-md">تحویل</h3>
+            <p data-i18n="proc_5_desc" class="text-body-md muted">بازبینی نهایی، ظریف‌کاری و تحویل پروژه.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. CONTACT & CONNECT -->
+    <section id="contact" class="section section-no-border matte-burgundy-section-glow">
+      <div class="container section-inner contact-grid">
+        <div class="contact-info">
+          <div class="section-heading-group">
+            <span class="text-label-sm kicker">05 / <span data-i18n="contact_kicker">ارتباط</span></span>
+            <h2 data-i18n="contact_title" class="text-headline-lg">بیایید چیزی معنادار بسازیم.</h2>
+          </div>
+
+          <p data-i18n="contact_subtext" class="text-body-lg muted">
+            پروژه‌ای در ذهن دارید یا به دنبال یک شریک دیجیتال هستید؟ بیایید گفتگو کنیم و امکانات را بررسی کنیم.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:ilkaygh95@gmail.com" class="contact-link-card matte-burgundy-glass matte-burgundy-glass-hover">
+              <div class="contact-link-left">
+                <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent-text);" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+                <div class="contact-link-meta">
+                  <span data-i18n="contact_email_label" class="text-label-sm muted">ایمیل مستقیم</span>
+                  <span class="text-title-md contact-link-val">ilkaygh95@gmail.com</span>
+                </div>
+              </div>
+              <svg class="icon icon-directional muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+
+            <a href="https://www.linkedin.com/in/selma-ghoreishi-284273459/" target="_blank" rel="noopener noreferrer" class="contact-link-card matte-burgundy-glass matte-burgundy-glass-hover">
+              <div class="contact-link-left">
+                <svg class="icon icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color: var(--accent-text);" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
+                <div class="contact-link-meta">
+                  <span data-i18n="contact_linkedin_label" class="text-label-sm muted">لینکدین</span>
+                  <span data-i18n="contact_linkedin_val" class="text-title-md">سلما قریشی</span>
+                </div>
+              </div>
+              <svg class="icon muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form id="contact-form" class="contact-form matte-burgundy-glass">
+            <div class="form-row-2">
+              <label class="field">
+                <span data-i18n="form_name" class="text-label-lg">نام</span>
+                <input id="form-name-input" name="name" type="text" required class="input" data-i18n-placeholder="ph_name" placeholder="نام و نام خانوادگی شما">
+              </label>
+
+              <label class="field">
+                <span data-i18n="form_email" class="text-label-lg">ایمیل</span>
+                <input id="form-email-input" name="email" type="email" required class="input" data-i18n-placeholder="ph_email" placeholder="you@domain.com">
+              </label>
+            </div>
+
+            <label class="field">
+              <span data-i18n="form_subject" class="text-label-lg">موضوع / نوع پروژه</span>
+              <select id="form-subject-input" name="subject" class="select">
+                <option value="Website Design & Development" data-i18n="opt_web">طراحی و توسعه وب‌سایت</option>
+                <option value="Business Digital Solutions" data-i18n="opt_business">راهکارهای دیجیتال کسب‌وکار</option>
+                <option value="Personal Digital Presence" data-i18n="opt_personal">حضور دیجیتال شخصی</option>
+                <option value="Creative Digital Experiences" data-i18n="opt_creative">تجربه‌های خلاقانه دیجیتال</option>
+                <option value="General Inquiry" data-i18n="opt_general">پرسش عمومی</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span data-i18n="form_message" class="text-label-lg">پیام</span>
+              <textarea id="form-message-input" name="message" rows="4" required class="textarea" data-i18n-placeholder="ph_message" placeholder="درباره پروژه، زمان‌بندی و اهداف خود بنویسید..."></textarea>
+            </label>
+
+            <div id="form-feedback" hidden role="status" class="feedback"></div>
+
+            <div class="form-actions">
+              <button id="form-submit-btn" type="submit" class="btn btn-primary btn-full btn-auto-sm">
+                <svg class="icon icon-directional" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                <span data-i18n="form_submit">ارسال درخواست</span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- G. FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/images/ilkora-logo.svg" alt="ILKORA" class="ilkora-logo logo-footer">
+        <p data-i18n="footer_desc" class="text-body-md footer-desc">
+          یک استودیو مستقل طراحی دیجیتال و فناوری خلاق که هویت‌های دیجیتال کاربردی و معنادار می‌سازد.
+        </p>
+      </div>
+
+      <div class="footer-col footer-nav-col">
+        <span data-i18n="footer_nav_heading" class="text-label-sm kicker footer-col-heading">ناوبری</span>
+        <a href="#home" data-i18n="nav_home" class="footer-link">خانه</a>
+        <a href="#about" data-i18n="nav_about" class="footer-link">درباره ما</a>
+        <a href="#services" data-i18n="nav_services" class="footer-link">خدمات</a>
+        <a href="#projects" data-i18n="nav_projects" class="footer-link">پروژه‌ها</a>
+        <a href="#contact" data-i18n="nav_contact" class="footer-link">تماس</a>
+      </div>
+
+      <div class="footer-col footer-srv-col">
+        <span data-i18n="footer_srv_heading" class="text-label-sm kicker footer-col-heading">خدمات</span>
+        <a href="services.html" data-i18n="srv_1_title" class="footer-link">طراحی و توسعه وب‌سایت</a>
+        <a href="services.html" data-i18n="srv_2_title" class="footer-link">راهکارهای دیجیتال کسب‌وکار</a>
+        <a href="services.html" data-i18n="srv_3_title" class="footer-link">حضور دیجیتال شخصی</a>
+        <a href="services.html" data-i18n="srv_4_title" class="footer-link">تجربه‌های خلاقانه دیجیتال</a>
+      </div>
+
+      <div class="footer-col footer-connect-col">
+        <span data-i18n="footer_connect_heading" class="text-label-sm kicker footer-col-heading">ارتباط</span>
+        <a href="mailto:ilkaygh95@gmail.com" class="footer-link">ilkaygh95@gmail.com</a>
+        <a href="https://www.linkedin.com/in/selma-ghoreishi-284273459/" target="_blank" rel="noopener noreferrer" data-i18n="contact_linkedin_label" class="footer-link">لینکدین</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span data-i18n="footer_copy" class="text-label-sm muted">© ۲۰۲۶ استودیو ILKORA. تمامی حقوق محفوظ است.</span>
+        <span data-i18n="footer_note" class="text-label-sm muted">استودیو مستقل طراحی دیجیتال و خلاقیت</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div id="project-modal" hidden class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div class="modal-title-group">
+          <span id="modal-category" class="text-label-sm kicker"></span>
+          <h3 id="modal-title" class="text-headline-md"></h3>
+        </div>
+        <button id="modal-close-btn" type="button" class="modal-close" aria-label="Close project details">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <img id="modal-image" src="" alt="" class="modal-image">
+      <p id="modal-details" class="text-body-lg muted"></p>
+      <div class="modal-footer">
+        <button id="modal-cta-btn" type="button" class="btn btn-primary">
+          <span data-i18n="modal_cta">گفتگو درباره مسیر مشابه</span>
+          <svg class="icon icon-directional" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
